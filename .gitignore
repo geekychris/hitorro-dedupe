@@ -36,3 +36,6 @@ Thumbs.db
 *.bv
 *.bloom
 bloomfilter/
+
+# Local Maven repository (cloudstack build)
+.mvn-repo/
